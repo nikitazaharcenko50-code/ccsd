@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aether_visuals",
+  "version": "${version}",
+  "name": "AETHER VISUALS",
+  "description": "Original pixel-styled visual client with custom GUI and HUD.",
+  "authors": [
+    "AETHER team"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.aether.visuals.AetherVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
